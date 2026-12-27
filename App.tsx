@@ -29,7 +29,7 @@ import Plus from './src/screens/Plus';
 import Analisis from './src/screens/Analisis';
 import Plan from './src/screens/Plan';
 import Series from './src/screens/Series';
-import Segmento from './src/screens/Segmento';
+import MotoHome, { MotoDetalle } from './src/screens/Moto';
 import Dispositivos from './src/screens/Dispositivos';
 import AvatarScreen from './src/screens/Avatar';
 
@@ -78,9 +78,10 @@ function Root() {
         <Stack.Screen name="Analisis" component={Analisis} />
         <Stack.Screen name="Plan" component={Plan} />
         <Stack.Screen name="Series" component={Series} />
-        <Stack.Screen name="Segmento" component={Segmento} />
         <Stack.Screen name="Dispositivos" component={Dispositivos} />
         <Stack.Screen name="Avatar" component={AvatarScreen} />
+        <Stack.Screen name="Moto" component={MotoHome} />
+        <Stack.Screen name="MotoDetalle" component={MotoDetalle} />
       </Stack.Navigator>
     </NavigationContainer>
   );
